@@ -29,14 +29,6 @@ Tài khoản demo: `demo` / `Demo123!`. Tài liệu API: http://127.0.0.1:8000/d
 
 Không mở trực tiếp file `index.html`, vì giao diện cần gọi API.
 
-## Giữ dữ liệu từ bản cũ (v3 đến v7)
-
-1. Tắt server cũ (Ctrl+C).
-2. Chép `backend/data/smartspend.sqlite3` của bản cũ vào `SmartSpend_v8/backend/data/`. Giữ lại file gốc để dự phòng.
-3. Chạy v8. Server tự thêm bảng mới và gom giao dịch cũ vào ví "Tiền mặt". Tài khoản, giao dịch, ngân sách và danh mục cũ được giữ nguyên.
-
-Mục tiêu tiết kiệm và sổ vay nợ của bản cũ vẫn nằm trong file dữ liệu nhưng v8 không hiển thị. Nếu từng ghi vay nợ ở v7, số dư ví ở v8 không còn tính các khoản đó.
-
 ## Chức năng
 
 | Trang | Làm được gì |
