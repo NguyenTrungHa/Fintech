@@ -1,4 +1,4 @@
-# SmartSpend v8.0
+# SmartSpend
 
 Ứng dụng web quản lý chi tiêu và lập ngân sách cá nhân cho sinh viên. Đồ án môn FinTech.
 
@@ -74,4 +74,3 @@ docs/       tài liệu cho báo cáo, ảnh giao diện, file sao kê mẫu
 - Đoán danh mục và dự báo dùng luật và công thức, không phải mô hình AI.
 - Chưa có xác minh email, quên mật khẩu, HTTPS và sao lưu tự động, nên chưa phù hợp để đưa lên Internet.
 
-Phông chữ IBM Plex Sans (giấy phép OFL) và biểu tượng Phosphor Icons (MIT) được chép sẵn trong dự án.
