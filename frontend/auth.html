@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đăng nhập SmartSpend</title>
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/auth.js"></script>
+</head>
+<body>
+  <main class="auth-page">
+  <div class="auth">
+    <div class="auth-form">
+      <span class="brand">SmartSpend</span>
+      <div id="login">
+        <h1>Đăng nhập</h1>
+        <form id="login-form">
+          <div class="field"><label for="login-user">Tên đăng nhập hoặc email</label><input id="login-user" name="username" required autocomplete="username"></div>
+          <div class="field"><label for="login-pass">Mật khẩu</label><input id="login-pass" name="password" type="password" required autocomplete="current-password"></div>
+          <p class="error" role="alert" hidden></p>
+          <button class="btn main">Đăng nhập</button>
+        </form>
+        <button type="button" class="btn" id="demo">Xem thử bằng tài khoản demo</button>
+        <p>Chưa có tài khoản? <a href="#dang-ky">Đăng ký</a></p>
+      </div>
+      <div id="register" hidden>
+        <h1>Tạo tài khoản</h1>
+        <form id="register-form">
+          <div class="field"><label for="r-name">Họ và tên</label><input id="r-name" name="fullName" required minlength="2" maxlength="70" autocomplete="name"></div>
+          <div class="field"><label for="r-user">Tên đăng nhập</label><input id="r-user" name="username" required minlength="4" maxlength="32" pattern="[A-Za-z0-9_.\-]+" title="Chữ không dấu, số, dấu chấm, gạch dưới, gạch ngang" autocomplete="username"><small>Từ 4 ký tự, chữ không dấu và số.</small></div>
+          <div class="field"><label for="r-email">Email</label><input id="r-email" name="email" type="email" required maxlength="120" autocomplete="email"></div>
+          <div class="field"><label for="r-pass">Mật khẩu</label><input id="r-pass" name="password" type="password" required minlength="8" maxlength="128" autocomplete="new-password"><small>Từ 8 ký tự. Đừng dùng lại mật khẩu ngân hàng.</small></div>
+          <div class="field"><label for="r-again">Nhập lại mật khẩu</label><input id="r-again" name="again" type="password" required autocomplete="new-password"></div>
+          <label class="check"><input type="checkbox" name="consent" required><span>Tôi đồng ý để SmartSpend lưu dữ liệu thu chi tôi nhập, theo <a href="privacy.html" target="_blank">thông báo xử lý dữ liệu</a>.</span></label>
+          <p class="error" role="alert" hidden></p>
+          <button class="btn main">Tạo tài khoản</button>
+        </form>
+        <p>Đã có tài khoản? <a href="#">Đăng nhập</a></p>
+      </div>
+    </div>
+  </div>
+  </main>
+</body>
+</html>

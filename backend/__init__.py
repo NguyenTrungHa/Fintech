@@ -1,0 +1,1 @@
+"""SmartSpend backend package."""

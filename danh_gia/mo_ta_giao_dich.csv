@@ -1,0 +1,94 @@
+loai,mo_ta,danh_muc
+expense,Cơm tấm sườn,food
+expense,Bún đậu mắm tôm,food
+expense,Trà sữa Phúc Long,food
+expense,Mixue kem và trà,food
+expense,Ăn lẩu với lớp,food
+expense,Mua rau thịt ngoài chợ,food
+expense,Bánh mì sáng,food
+expense,Highlands Coffee,food
+expense,Đi siêu thị Co.opmart,food
+expense,Nước suối,food
+expense,Gà rán KFC,food
+expense,Xôi sáng,food
+expense,Hủ tiếu gõ,food
+expense,GrabFood trưa,food
+expense,Sinh tố cổng trường,food
+expense,Tiền phòng tháng này,housing
+expense,Tiền điện,housing
+expense,Tiền nước,housing
+expense,Wifi phòng trọ,housing
+expense,Đóng tiền KTX,housing
+expense,Phí rác và vệ sinh,housing
+expense,Đổi bình gas,housing
+expense,Cước internet FPT,housing
+expense,Tiền cọc nhà,housing
+expense,Sửa vòi nước phòng,housing
+expense,Đổ xăng Petrolimex,transport
+expense,Grab đi học,transport
+expense,Vé xe buýt tháng,transport
+expense,Gửi xe ở trường,transport
+expense,Thay nhớt xe,transport
+expense,Vá lốp,transport
+expense,Vé xe khách về quê,transport
+expense,Xanh SM ra bến xe,transport
+expense,Gojek về trọ,transport
+expense,Vé tàu Tết,transport
+expense,Đơn hàng Shopee,shopping
+expense,Mua áo thun,shopping
+expense,Giày đi học,shopping
+expense,Sữa rửa mặt,shopping
+expense,Mua tai nghe,shopping
+expense,Ốp lưng điện thoại,shopping
+expense,Đồ dùng phòng tắm Guardian,shopping
+expense,Quần jean Uniqlo,shopping
+expense,Lazada sạc dự phòng,shopping
+expense,Balo mới,shopping
+expense,Vé xem phim CGV,entertainment
+expense,Netflix tháng 12,entertainment
+expense,Spotify sinh viên,entertainment
+expense,Hát karaoke,entertainment
+expense,Nạp game Liên Quân,entertainment
+expense,Sân cầu lông,entertainment
+expense,Du lịch Đà Lạt,entertainment
+expense,Vé concert,entertainment
+expense,Board game cafe,entertainment
+expense,Bida với bạn,entertainment
+expense,Photo đề cương,education
+expense,Mua giáo trình,education
+expense,Học phí kỳ 2,education
+expense,Khóa học tiếng Anh,education
+expense,Lệ phí thi TOEIC,education
+expense,Bút và vở,education
+expense,In báo cáo đồ án,education
+expense,Đóng bìa cứng luận văn,education
+expense,Phí thư viện,education
+expense,Sách kỹ năng,education
+expense,Cắt tóc,other
+expense,Mua thuốc cảm,other
+expense,Khám răng,other
+expense,Quà sinh nhật bạn,other
+expense,Ủng hộ quỹ lớp,other
+expense,Nạp điện thoại,other
+expense,Phí rút tiền ATM,other
+expense,Đám cưới anh họ,other
+income,Lương tháng 12,salary
+income,Lương công ty,salary
+income,Salary December,salary
+income,Trả lương thực tập,salary
+income,Lương gia sư,parttime
+income,Tiền dạy kèm toán,parttime
+income,Lương làm thêm quán cà phê,parttime
+income,Freelance thiết kế logo,parttime
+income,Tiền công phát tờ rơi,parttime
+income,CTV viết bài,parttime
+income,Ca làm cuối tuần,parttime
+income,Mẹ gửi tiền,other_income
+income,Bố gửi sinh hoạt phí,other_income
+income,Học bổng khuyến khích,other_income
+income,Được lì xì,other_income
+income,Bán sách cũ,other_income
+income,Bạn trả nợ,other_income
+income,Hoàn tiền ví,other_income
+income,Tiền thưởng cuộc thi,other_income
+income,Lãi tiết kiệm,other_income
